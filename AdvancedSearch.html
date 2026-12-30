@@ -433,7 +433,7 @@ function loadWithProgress(eds, label, job, cb){
 // Enter in the box runs the search, as the button does
 function searchOnEnter(box, run){ box.addEventListener('keydown', function(e){
   if (e.key==='Enter'){ e.preventDefault(); if (!busyEls().job) run(); } }); }
-window.PAGE_PREFIX={"EpInd": "articles/", "CII": "articles/", "MAR": "articles/", "TamAnt": "articles/"};window.CORPUS_NAMES={"EpInd": "Epigraphia Indica", "CII": "Corpus Inscriptionum Indicarum", "MAR": "Mysore Archaeological Reports", "TamAnt": "Tamilian Antiquary"};
+window.PAGE_PREFIX={"EpInd": "articles/", "CII": "articles/", "MAR": "articles/", "TamAnt": "articles/", "IAR": "articles/"};window.CORPUS_NAMES={"EpInd": "Epigraphia Indica", "CII": "Corpus Inscriptionum Indicarum", "MAR": "Mysore Archaeological Reports", "TamAnt": "Tamilian Antiquary", "IAR": "Indian Archaeology - A Review"};
 var q=document.getElementById('q'), w=document.getElementById('w'), info=document.getElementById('info'),
     tb=document.querySelector('#res tbody'), pager=document.getElementById('pager'), PAGES=window.PAGE_PREFIX||{},
     goBtn=document.getElementById('go'), partial=document.getElementById('partial');
